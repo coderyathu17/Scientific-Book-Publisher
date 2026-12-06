@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian Press – Scientific Books</title>
+<meta name="description" content="Meridian Press publishes peer-reviewed textbooks and monographs in physics, chemistry, biology and mathematics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#top">Meridian Press</a>
+  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+  <nav id="nav">
+    <a href="#catalogue">Catalogue</a>
+    <a href="#about">About</a>
+    <a href="#authors">For authors</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Books that show their working.</h1>
+      <p>Meridian Press publishes peer-reviewed textbooks and monographs for students, researchers and curious readers across the sciences.</p>
+      <a class="btn" href="#catalogue">Browse the catalogue</a>
+    </div>
+    <div class="elements" aria-hidden="true" id="elements"></div>
+  </section>
+
+  <section id="catalogue" class="section">
+    <h2>Catalogue</h2>
+    <div class="tools">
+      <div class="filters" id="filters" role="group" aria-label="Filter by subject"></div>
+      <label class="search"><span class="sr">Search books</span>
+        <input type="search" id="search" placeholder="Search title or author">
+      </label>
+    </div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <p class="empty" id="empty" hidden>No books match. Try another subject or clear the search.</p>
+  </section>
+
+  <section id="about" class="section about">
+    <h2>About the press</h2>
+    <p>Every title goes through two rounds of external peer review and a check of all equations, data and figures before it is printed. Our books are available in print, as e-books and as open-access PDFs for selected titles.</p>
+    <dl class="facts">
+      <div><dt>Founded</dt><dd>1987</dd></div>
+      <div><dt>Titles in print</dt><dd>340+</dd></div>
+      <div><dt>Review rounds</dt><dd>2</dd></div>
+    </dl>
+  </section>
+
+  <section id="authors" class="section">
+    <h2>Submit a manuscript</h2>
+    <p class="lead">Send a short proposal. An editor replies within 10 working days.</p>
+    <form id="form" novalidate>
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Subject area
+        <select name="subject" required><option value="">Select…</option></select>
+      </label>
+      <label>Book summary<textarea name="summary" rows="4" required minlength="40"></textarea></label>
+      <button class="btn" type="submit">Send proposal</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer id="contact">
+  <p><strong>Meridian Press</strong> · 12 Observatory Road · editors@meridianpress.example</p>
+  <p>© <span id="year"></span> Meridian Press. Demo website.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
